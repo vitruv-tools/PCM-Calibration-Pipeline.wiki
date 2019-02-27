@@ -30,4 +30,4 @@ After that you can start the pipeline (http://localhost:8080/) and watch the res
 The second method is a bit more complicated as you need to clone the repository, import the projects and also download Eclipse and Eclipse projects.
 
 1. The import is very easy you only need to clone the project and import the root Gradle project in your favorite IDE.
-2. Please consult the Dockerfile for the next setup steps as it documents all parts that need to be installed and configured (Maybe I will add detailed steps later).
+2. Please consult the Dockerfile for the next setup steps as it documents all parts that need to be installed and configured (Maybe we will add detailed steps later).
