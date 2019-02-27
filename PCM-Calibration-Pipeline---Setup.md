@@ -17,5 +17,7 @@ This can be done with the following command: `docker cp LOCALPATH/docker-data/ p
 (For testing purposes you can use the PCM and the monitoring data from the cocome-casestudy project which is contained in this repository - Location: [Casestudy Data](https://github.com/vitruv-tools/PCM-Calibration-Pipeline/tree/master/modelrefinement.parameters.root/modelrefinement.parameters.casestudy/casestudy-data)
 
 Then go to the webinterface and create the configuration (http://localhost:8080/create).
-The result should similar to:
+The result should look similar to:
 ![Configuration](https://raw.githubusercontent.com/vitruv-tools/PCM-Calibration-Pipeline/master/images/create-overview.png)
+
+Afterwards you can start the pipeline (http://localhost:8080/) and watch the results (http://localhost:8080/results) as soon as the pipeline finished.
