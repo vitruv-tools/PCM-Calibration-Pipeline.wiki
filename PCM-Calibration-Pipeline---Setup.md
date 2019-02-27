@@ -2,7 +2,7 @@
 
 There are two ways how the Calibration Pipeline can be used.
 
-If you only want to use the Calibration Pipeline i **recommend** using the Docker image.
+If you only want to use the Calibration Pipeline we **recommend** using the Docker image.
 
 If you want to extend the Calibration Pipeline it makes sense to fork the repository and modify the Docker image so it loads the current version of the Pipeline from **your** Repository. Then you can import the Gradle projects, perform changes and add extensions, push your changes to your repository and the Docker Container automatically pulls the changes). --> The big advantage is that you do not need to Setup an Eclipse Version with the PCM plugins (The Docker Image does that for you).
 
