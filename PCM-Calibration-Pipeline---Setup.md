@@ -24,7 +24,7 @@ Then go to the webinterface and create the configuration (http://localhost:8080/
 The result should look similar to:
 ![Configuration](https://raw.githubusercontent.com/vitruv-tools/PCM-Calibration-Pipeline/master/images/create-overview.png)
 
-Afterwards you can start the pipeline (http://localhost:8080/) and watch the results (http://localhost:8080/results) as soon as the pipeline finished.
+After that you can start the pipeline (http://localhost:8080/) and watch the results (http://localhost:8080/results) as soon as the pipeline finished.
 
 ## 2. Gradle
 The second method is a bit more complicated as you need to clone the repository, import the projects and also download Eclipse and Eclipse projects.
