@@ -16,7 +16,7 @@ This is the easier way. You only need docker installed on your machine.
 5. Run the headless PCM implementation.
     * Using Docker: `docker run --name pcm-headless -p 8080:8080 --network=pcm-network davmonsch/pcm-headless-rest` (**Care**: The docker container needs to have the name **pcm-headless**, otherwise you need to change the URL in the web UI of the pipeline)
     * Using Gradle: [https://github.com/dmonsch/PCM-Headless/wiki/Setup-using-Gradle-project](https://github.com/dmonsch/PCM-Headless/wiki/Setup-using-Gradle-project)
-6. Now you can run the docker image of the pipeline: `docker run --name pcm-pipeline -p 8081:8081 --net=pcm-network pcm-calibration-pipeline`
+6. Now you can run the docker image of the pipeline: `docker run --name pcm-pipeline -p 8081:8081 --net=pcm-network pcm-pipeline`
 7. You can access the web interface on http://localhost:8081/
 8. If you want to know about the simulations of the architectural models you can view [http://localhost:8080/](http://localhost:8080/).
 
