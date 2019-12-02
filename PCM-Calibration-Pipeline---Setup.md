@@ -18,7 +18,7 @@ This is the easier way. You only need docker installed on your machine.
     * Using Gradle: [https://github.com/dmonsch/PCM-Headless/wiki/Setup-using-Gradle-project](https://github.com/dmonsch/PCM-Headless/wiki/Setup-using-Gradle-project)
 6. Now you can run the docker image of the pipeline: `docker run --name pcm-pipeline -p 8081:8081 --net=pcm-network pcm-calibration-pipeline`
 7. You can access the web interface on http://localhost:8081/
-8. If you want to know about the simulations of the architectural models you can view [http://localhost:8081/](http://localhost:8081/).
+8. If you want to know about the simulations of the architectural models you can view [http://localhost:8080/](http://localhost:8080/).
 
 The next step is to transfer the data (PCM models and monitoring) to the docker container.
 This can be done with the following command: `docker cp LOCALPATH/docker-data/ pipe:/etc/docker-data/`.
